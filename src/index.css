@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Styles de base minimalistes */
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
